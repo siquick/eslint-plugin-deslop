@@ -1,0 +1,2311 @@
+{
+  "source": "slop-replacements.txt",
+  "count": 237,
+  "entries": [
+    {
+      "phrase": "delve into",
+      "replacement": "explore, examine, or analyze",
+      "suggestions": [
+        "explore",
+        "examine",
+        "analyze"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "navigate the landscape",
+      "replacement": "understand the situation, explore the field",
+      "suggestions": [
+        "understand the situation",
+        "explore the field"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "paradigm shift",
+      "replacement": "major change, fundamental shift",
+      "suggestions": [
+        "major change",
+        "fundamental shift"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "game-changer",
+      "replacement": "significant advancement, important development",
+      "suggestions": [
+        "significant advancement",
+        "important development"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "transformative",
+      "replacement": "describe the actual change that occurred",
+      "suggestions": [
+        "describe the actual change that occurred"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "unlock potential",
+      "replacement": "enable, allow, make possible",
+      "suggestions": [
+        "enable",
+        "allow",
+        "make possible"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "seamlessly integrate",
+      "replacement": "integrate, combine, work together",
+      "suggestions": [
+        "integrate",
+        "combine",
+        "work together"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "holistic approach",
+      "replacement": "comprehensive method, complete strategy",
+      "suggestions": [
+        "comprehensive method",
+        "complete strategy"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "robust solution",
+      "replacement": "reliable system, strong approach",
+      "suggestions": [
+        "reliable system",
+        "strong approach"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "deep dive",
+      "replacement": "detailed analysis, thorough examination",
+      "suggestions": [
+        "detailed analysis",
+        "thorough examination"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "tapestry of",
+      "replacement": "collection of, mixture of",
+      "suggestions": [
+        "collection of",
+        "mixture of"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "realm of possibilities",
+      "replacement": "opportunities, options",
+      "suggestions": [
+        "opportunities",
+        "options"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "unprecedented",
+      "replacement": "rare, unusual, or explain what makes it unique",
+      "suggestions": [
+        "rare",
+        "unusual",
+        "explain what makes it unique"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "groundbreaking",
+      "replacement": "innovative, new, or explain the innovation",
+      "suggestions": [
+        "innovative",
+        "new",
+        "explain the innovation"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "treasure trove",
+      "replacement": "collection, resource, source",
+      "suggestions": [
+        "collection",
+        "resource",
+        "source"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "uncharted waters",
+      "replacement": "new territory, unexplored area",
+      "suggestions": [
+        "new territory",
+        "unexplored area"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "shed light on",
+      "replacement": "explain, clarify, reveal",
+      "suggestions": [
+        "explain",
+        "clarify",
+        "reveal"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "at the end of the day",
+      "replacement": "ultimately, finally, in conclusion",
+      "suggestions": [
+        "ultimately",
+        "finally",
+        "in conclusion"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "moving forward",
+      "replacement": "in the future, next, from now on",
+      "suggestions": [
+        "in the future",
+        "next",
+        "from now on"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "key takeaways",
+      "replacement": "main points, summary, conclusions",
+      "suggestions": [
+        "main points",
+        "summary",
+        "conclusions"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "breakthrough",
+      "replacement": "advancement, discovery, or explain what barrier was overcome",
+      "suggestions": [
+        "advancement",
+        "discovery",
+        "explain what barrier was overcome"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "thrilling time to be alive",
+      "replacement": "be specific about the advancement you're discussing",
+      "suggestions": [
+        "be specific about the advancement you're discussing"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "dazzling pace",
+      "replacement": "rapid speed, fast rate",
+      "suggestions": [
+        "rapid speed",
+        "fast rate"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "rewriting history",
+      "replacement": "changing our understanding, creating new precedent",
+      "suggestions": [
+        "changing our understanding",
+        "creating new precedent"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "it's clear that",
+      "replacement": "state your point directly without the preamble",
+      "suggestions": [
+        "state your point directly without the preamble"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "I'm excited to announce",
+      "replacement": "just announce it directly",
+      "suggestions": [
+        "just announce it directly"
+      ],
+      "category": "Stop Words",
+      "points": 3
+    },
+    {
+      "phrase": "thrilled to share",
+      "replacement": "share it without the emotional wrapper",
+      "suggestions": [
+        "share it without the emotional wrapper"
+      ],
+      "category": "Stop Words",
+      "points": 3
+    },
+    {
+      "phrase": "proud to announce",
+      "replacement": "remove the self-congratulation",
+      "suggestions": [
+        "remove the self-congratulation"
+      ],
+      "category": "Stop Words",
+      "points": 3
+    },
+    {
+      "phrase": "happy to share",
+      "replacement": "skip the filler, share the content",
+      "suggestions": [
+        "skip the filler",
+        "share the content"
+      ],
+      "category": "Stop Words",
+      "points": 3
+    },
+    {
+      "phrase": "big news!",
+      "replacement": "if it's important, explain why",
+      "suggestions": [
+        "if it's important",
+        "explain why"
+      ],
+      "category": "Stop Words",
+      "points": 3
+    },
+    {
+      "phrase": "just launched",
+      "replacement": "state what you launched and why it matters",
+      "suggestions": [
+        "state what you launched and why it matters"
+      ],
+      "category": "Stop Words",
+      "points": 3
+    },
+    {
+      "phrase": "guess what?",
+      "replacement": "state your point directly",
+      "suggestions": [
+        "state your point directly"
+      ],
+      "category": "Stop Words",
+      "points": 3
+    },
+    {
+      "phrase": "check out",
+      "replacement": "describe what it is and why it matters",
+      "suggestions": [
+        "describe what it is and why it matters"
+      ],
+      "category": "Stop Words",
+      "points": 3
+    },
+    {
+      "phrase": "can't wait to share",
+      "replacement": "then share it without padding",
+      "suggestions": [
+        "then share it without padding"
+      ],
+      "category": "Stop Words",
+      "points": 3
+    },
+    {
+      "phrase": "synergy",
+      "replacement": "collaboration, cooperation, combined effort",
+      "suggestions": [
+        "collaboration",
+        "cooperation",
+        "combined effort"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "leverage",
+      "replacement": "use, apply, take advantage of",
+      "suggestions": [
+        "use",
+        "apply",
+        "take advantage of"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "circle back",
+      "replacement": "follow up, return to, revisit",
+      "suggestions": [
+        "follow up",
+        "return to",
+        "revisit"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "low-hanging fruit",
+      "replacement": "easy wins, simple tasks, quick improvements",
+      "suggestions": [
+        "easy wins",
+        "simple tasks",
+        "quick improvements"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "move the needle",
+      "replacement": "make progress, create impact, improve results",
+      "suggestions": [
+        "make progress",
+        "create impact",
+        "improve results"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "think outside the box",
+      "replacement": "be creative, find new approaches, innovate",
+      "suggestions": [
+        "be creative",
+        "find new approaches",
+        "innovate"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "touch base",
+      "replacement": "meet, discuss, check in",
+      "suggestions": [
+        "meet",
+        "discuss",
+        "check in"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "take it offline",
+      "replacement": "discuss privately, continue later",
+      "suggestions": [
+        "discuss privately",
+        "continue later"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "pivot",
+      "replacement": "change direction, adjust strategy, shift approach",
+      "suggestions": [
+        "change direction",
+        "adjust strategy",
+        "shift approach"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "disruptive",
+      "replacement": "explain what it changes and how",
+      "suggestions": [
+        "explain what it changes and how"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "bandwidth",
+      "replacement": "time, capacity, availability",
+      "suggestions": [
+        "time",
+        "capacity",
+        "availability"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "stakeholders",
+      "replacement": "people involved, team members, participants",
+      "suggestions": [
+        "people involved",
+        "team members",
+        "participants"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "value-add",
+      "replacement": "benefit, advantage, improvement",
+      "suggestions": [
+        "benefit",
+        "advantage",
+        "improvement"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "thought leader",
+      "replacement": "expert, specialist, authority",
+      "suggestions": [
+        "expert",
+        "specialist",
+        "authority"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "best practices",
+      "replacement": "effective methods, proven approaches",
+      "suggestions": [
+        "effective methods",
+        "proven approaches"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "blue-sky thinking",
+      "replacement": "creative thinking, brainstorming, ideation",
+      "suggestions": [
+        "creative thinking",
+        "brainstorming",
+        "ideation"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "ideate",
+      "replacement": "brainstorm, create ideas, think creatively",
+      "suggestions": [
+        "brainstorm",
+        "create ideas",
+        "think creatively"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "operationalize",
+      "replacement": "implement, execute, put into practice",
+      "suggestions": [
+        "implement",
+        "execute",
+        "put into practice"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "socialize",
+      "replacement": "share, discuss, get feedback on",
+      "suggestions": [
+        "share",
+        "discuss",
+        "get feedback on"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "big data",
+      "replacement": "large datasets, data analysis",
+      "suggestions": [
+        "large datasets",
+        "data analysis"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "digital transformation",
+      "replacement": "adopting digital tools, modernizing technology",
+      "suggestions": [
+        "adopting digital tools",
+        "modernizing technology"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "AI-powered",
+      "replacement": "uses AI, incorporates machine learning",
+      "suggestions": [
+        "uses AI",
+        "incorporates machine learning"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "deliverables",
+      "replacement": "outputs, results, products",
+      "suggestions": [
+        "outputs",
+        "results",
+        "products"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "empower",
+      "replacement": "enable, allow, give authority to",
+      "suggestions": [
+        "enable",
+        "allow",
+        "give authority to"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "optimize",
+      "replacement": "improve, enhance, make more efficient",
+      "suggestions": [
+        "improve",
+        "enhance",
+        "make more efficient"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "streamline",
+      "replacement": "simplify, make efficient, improve process",
+      "suggestions": [
+        "simplify",
+        "make efficient",
+        "improve process"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "amazing",
+      "replacement": "use specific, measurable descriptors",
+      "suggestions": [
+        "use specific",
+        "measurable descriptors"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "incredible",
+      "replacement": "provide concrete details instead",
+      "suggestions": [
+        "provide concrete details instead"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "unbelievable",
+      "replacement": "describe what makes it remarkable",
+      "suggestions": [
+        "describe what makes it remarkable"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "mind-blowing",
+      "replacement": "explain the impact or innovation",
+      "suggestions": [
+        "explain the impact",
+        "innovation"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "revolutionary",
+      "replacement": "describe the actual change",
+      "suggestions": [
+        "describe the actual change"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "miracle",
+      "replacement": "unexpected result, surprising outcome",
+      "suggestions": [
+        "unexpected result",
+        "surprising outcome"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "best-in-class",
+      "replacement": "leading, top-performing, highest-rated",
+      "suggestions": [
+        "leading",
+        "top-performing",
+        "highest-rated"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "click here",
+      "replacement": "describe what they'll see/get",
+      "suggestions": [
+        "describe what they'll see/get"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "buy now",
+      "replacement": "explain the value proposition",
+      "suggestions": [
+        "explain the value proposition"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "limited time offer",
+      "replacement": "state the specific deadline",
+      "suggestions": [
+        "state the specific deadline"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "guaranteed",
+      "replacement": "explain the terms clearly",
+      "suggestions": [
+        "explain the terms clearly"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "risk-free",
+      "replacement": "describe the policy explicitly",
+      "suggestions": [
+        "describe the policy explicitly"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "must-have",
+      "replacement": "explain why it's necessary",
+      "suggestions": [
+        "explain why it's necessary"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "next-level",
+      "replacement": "describe the improvement",
+      "suggestions": [
+        "describe the improvement"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "raise the bar",
+      "replacement": "set new standards, improve expectations",
+      "suggestions": [
+        "set new standards",
+        "improve expectations"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "basically",
+      "replacement": "remove it or be more precise",
+      "suggestions": [
+        "remove it",
+        "be more precise"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "essentially",
+      "replacement": "remove it or be more specific",
+      "suggestions": [
+        "remove it",
+        "be more specific"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "actually",
+      "replacement": "often unnecessary - remove it",
+      "suggestions": [
+        "often unnecessary - remove it"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "em dash (—)",
+      "replacement": "use periods, commas, or remove the dramatic pause",
+      "suggestions": [
+        "use periods",
+        "commas",
+        "remove the dramatic pause"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "landscape is changing",
+      "replacement": "be specific about what changed",
+      "suggestions": [
+        "be specific about what changed"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "ever-changing world",
+      "replacement": "specify the change or time period",
+      "suggestions": [
+        "specify the change",
+        "time period"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "fast-paced environment",
+      "replacement": "describe what makes it fast-paced",
+      "suggestions": [
+        "describe what makes it fast-paced"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "crucial to understand",
+      "replacement": "state your point directly",
+      "suggestions": [
+        "state your point directly"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "vital to recognize",
+      "replacement": "remove the preamble, make your point",
+      "suggestions": [
+        "remove the preamble",
+        "make your point"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "important to note that",
+      "replacement": "just state the fact",
+      "suggestions": [
+        "just state the fact"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "worth mentioning",
+      "replacement": "if it's worth mentioning, just mention it",
+      "suggestions": [
+        "if it's worth mentioning",
+        "just mention it"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "proven track record",
+      "replacement": "cite specific achievements or metrics",
+      "suggestions": [
+        "cite specific achievements",
+        "metrics"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "time-tested",
+      "replacement": "state how long and what outcomes",
+      "suggestions": [
+        "state how long and what outcomes"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "tried and true",
+      "replacement": "cite specific results or history",
+      "suggestions": [
+        "cite specific results",
+        "history"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "exciting times ahead",
+      "replacement": "describe what's coming specifically",
+      "suggestions": [
+        "describe what's coming specifically"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "bright future",
+      "replacement": "explain what makes it bright",
+      "suggestions": [
+        "explain what makes it bright"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "promising outlook",
+      "replacement": "specify the promise",
+      "suggestions": [
+        "specify the promise"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "poised to become",
+      "replacement": "state what it is now and when",
+      "suggestions": [
+        "state what it is now and when"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "set to revolutionize",
+      "replacement": "describe the actual change",
+      "suggestions": [
+        "describe the actual change"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "on the brink of",
+      "replacement": "state the situation clearly",
+      "suggestions": [
+        "state the situation clearly"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "heralds a new era",
+      "replacement": "describe what's different",
+      "suggestions": [
+        "describe what's different"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "ushers in change",
+      "replacement": "describe the change",
+      "suggestions": [
+        "describe the change"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "watershed moment",
+      "replacement": "explain why it matters",
+      "suggestions": [
+        "explain why it matters"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "inflection point",
+      "replacement": "describe the turning point",
+      "suggestions": [
+        "describe the turning point"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "tipping point",
+      "replacement": "explain what tipped and why",
+      "suggestions": [
+        "explain what tipped and why"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "perfect storm",
+      "replacement": "list the specific factors",
+      "suggestions": [
+        "list the specific factors"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "convergence of",
+      "replacement": "list what is combining",
+      "suggestions": [
+        "list what is combining"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "at the forefront",
+      "replacement": "explain the leadership position",
+      "suggestions": [
+        "explain the leadership position"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "spearheading",
+      "replacement": "describe the leadership role",
+      "suggestions": [
+        "describe the leadership role"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "pioneering",
+      "replacement": "explain what is new or first",
+      "suggestions": [
+        "explain what is new",
+        "first"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "trailblazing",
+      "replacement": "describe the new path",
+      "suggestions": [
+        "describe the new path"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "industry-leading",
+      "replacement": "cite metrics or rankings",
+      "suggestions": [
+        "cite metrics",
+        "rankings"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "market-leading",
+      "replacement": "provide market share data",
+      "suggestions": [
+        "provide market share data"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "world-class",
+      "replacement": "cite comparative metrics",
+      "suggestions": [
+        "cite comparative metrics"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "best-of-breed",
+      "replacement": "specify which features are best",
+      "suggestions": [
+        "specify which features are best"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "bleeding-edge",
+      "replacement": "explain what's new about it",
+      "suggestions": [
+        "explain what's new about it"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "future-proof",
+      "replacement": "explain adaptability features",
+      "suggestions": [
+        "explain adaptability features"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "forward-thinking",
+      "replacement": "describe the strategy",
+      "suggestions": [
+        "describe the strategy"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "visionary approach",
+      "replacement": "describe the vision",
+      "suggestions": [
+        "describe the vision"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "strategic imperative",
+      "replacement": "explain why it's necessary",
+      "suggestions": [
+        "explain why it's necessary"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "key differentiator",
+      "replacement": "state what makes it different",
+      "suggestions": [
+        "state what makes it different"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "fundamentally different",
+      "replacement": "describe the difference",
+      "suggestions": [
+        "describe the difference"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "dramatically improved",
+      "replacement": "provide specific metrics",
+      "suggestions": [
+        "provide specific metrics"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "exponential growth",
+      "replacement": "cite actual growth numbers",
+      "suggestions": [
+        "cite actual growth numbers"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "unique opportunity",
+      "replacement": "explain what makes it unique",
+      "suggestions": [
+        "explain what makes it unique"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "compelling case",
+      "replacement": "present the evidence",
+      "suggestions": [
+        "present the evidence"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "undeniably",
+      "replacement": "present facts, let them speak",
+      "suggestions": [
+        "present facts",
+        "let them speak"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "beyond doubt",
+      "replacement": "state your conclusion directly",
+      "suggestions": [
+        "state your conclusion directly"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "needless to say",
+      "replacement": "then don't say it, or just say it",
+      "suggestions": [
+        "then don't say it",
+        "just say it"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "it goes without saying",
+      "replacement": "obviously it doesn't - just say it",
+      "suggestions": [
+        "obviously it doesn't - just say it"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "long story short",
+      "replacement": "tell the short story then",
+      "suggestions": [
+        "tell the short story then"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "cutting to the chase",
+      "replacement": "just do it",
+      "suggestions": [
+        "just do it"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "bottom line",
+      "replacement": "state the conclusion",
+      "suggestions": [
+        "state the conclusion"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "gaining traction",
+      "replacement": "cite adoption metrics",
+      "suggestions": [
+        "cite adoption metrics"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "picking up momentum",
+      "replacement": "provide growth data",
+      "suggestions": [
+        "provide growth data"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "on an upward trajectory",
+      "replacement": "show the trend with data",
+      "suggestions": [
+        "show the trend with data"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "skyrocketing",
+      "replacement": "provide actual numbers",
+      "suggestions": [
+        "provide actual numbers"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "meteoric rise",
+      "replacement": "cite growth rate and timeline",
+      "suggestions": [
+        "cite growth rate and timeline"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "unprecedented growth",
+      "replacement": "provide historical comparison",
+      "suggestions": [
+        "provide historical comparison"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "record-breaking",
+      "replacement": "cite the previous record and new one",
+      "suggestions": [
+        "cite the previous record and new one"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "bar-setting",
+      "replacement": "explain what bar was set",
+      "suggestions": [
+        "explain what bar was set"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "industry-defining",
+      "replacement": "explain how it defined industry",
+      "suggestions": [
+        "explain how it defined industry"
+      ],
+      "category": "AI Slop",
+      "points": 3
+    },
+    {
+      "phrase": "alignment",
+      "replacement": "agreement, coordination",
+      "suggestions": [
+        "agreement",
+        "coordination"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "get on the same page",
+      "replacement": "agree, coordinate, clarify",
+      "suggestions": [
+        "agree",
+        "coordinate",
+        "clarify"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "win-win",
+      "replacement": "mutually beneficial, both parties benefit",
+      "suggestions": [
+        "mutually beneficial",
+        "both parties benefit"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "cross-functional",
+      "replacement": "multiple departments, various teams",
+      "suggestions": [
+        "multiple departments",
+        "various teams"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "end-to-end solution",
+      "replacement": "complete system, full process",
+      "suggestions": [
+        "complete system",
+        "full process"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "one-stop-shop",
+      "replacement": "single provider, all services included",
+      "suggestions": [
+        "single provider",
+        "all services included"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "turnkey solution",
+      "replacement": "ready to use, complete system",
+      "suggestions": [
+        "ready to use",
+        "complete system"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "plug-and-play",
+      "replacement": "ready to use, no setup needed",
+      "suggestions": [
+        "ready to use",
+        "no setup needed"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "out-of-the-box",
+      "replacement": "included by default, standard feature",
+      "suggestions": [
+        "included by default",
+        "standard feature"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "full-stack",
+      "replacement": "complete system, all layers",
+      "suggestions": [
+        "complete system",
+        "all layers"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "hands on deck",
+      "replacement": "everyone working, full team effort",
+      "suggestions": [
+        "everyone working",
+        "full team effort"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "rolling up sleeves",
+      "replacement": "getting to work, taking action",
+      "suggestions": [
+        "getting to work",
+        "taking action"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "gold standard",
+      "replacement": "highest quality, best example",
+      "suggestions": [
+        "highest quality",
+        "best example"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "enterprise-grade",
+      "replacement": "reliable, secure, scalable",
+      "suggestions": [
+        "reliable",
+        "secure",
+        "scalable"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "production-ready",
+      "replacement": "stable, tested, deployable",
+      "suggestions": [
+        "stable",
+        "tested",
+        "deployable"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "battle-tested",
+      "replacement": "proven in production, reliable",
+      "suggestions": [
+        "proven in production",
+        "reliable"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "frictionless",
+      "replacement": "smooth, easy, simple",
+      "suggestions": [
+        "smooth",
+        "easy",
+        "simple"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "effortlessly",
+      "replacement": "easily, simply, smoothly",
+      "suggestions": [
+        "easily",
+        "simply",
+        "smoothly"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "transparency",
+      "replacement": "visibility, clarity, openness",
+      "suggestions": [
+        "visibility",
+        "clarity",
+        "openness"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "actionable insights",
+      "replacement": "useful data, clear recommendations",
+      "suggestions": [
+        "useful data",
+        "clear recommendations"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "data-backed",
+      "replacement": "supported by data, evidence-based",
+      "suggestions": [
+        "supported by data",
+        "evidence-based"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "first principles",
+      "replacement": "fundamental approach, basics-first",
+      "suggestions": [
+        "fundamental approach",
+        "basics-first"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "purpose-built",
+      "replacement": "designed specifically for, custom-made",
+      "suggestions": [
+        "designed specifically for",
+        "custom-made"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "bespoke",
+      "replacement": "custom, tailored, customized",
+      "suggestions": [
+        "custom",
+        "tailored",
+        "customized"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "white-glove service",
+      "replacement": "premium support, personalized service",
+      "suggestions": [
+        "premium support",
+        "personalized service"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "24/7",
+      "replacement": "always available, continuous",
+      "suggestions": [
+        "always available",
+        "continuous"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "high-availability",
+      "replacement": "rarely down, reliable uptime",
+      "suggestions": [
+        "rarely down",
+        "reliable uptime"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "fault-tolerant",
+      "replacement": "handles failures, stays running",
+      "suggestions": [
+        "handles failures",
+        "stays running"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "self-healing",
+      "replacement": "auto-recovery, automatic fixes",
+      "suggestions": [
+        "auto-recovery",
+        "automatic fixes"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "auto-scaling",
+      "replacement": "adjusts capacity automatically",
+      "suggestions": [
+        "adjusts capacity automatically"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "on-demand",
+      "replacement": "when needed, available immediately",
+      "suggestions": [
+        "when needed",
+        "available immediately"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "cloud-native",
+      "replacement": "built for cloud, designed for distributed systems",
+      "suggestions": [
+        "built for cloud",
+        "designed for distributed systems"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "microservices",
+      "replacement": "small services, modular architecture",
+      "suggestions": [
+        "small services",
+        "modular architecture"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "serverless",
+      "replacement": "no server management, managed infrastructure",
+      "suggestions": [
+        "no server management",
+        "managed infrastructure"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "real-time",
+      "replacement": "immediate, instant, no delay",
+      "suggestions": [
+        "immediate",
+        "instant",
+        "no delay"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "lightning-fast",
+      "replacement": "very fast (cite actual speed)",
+      "suggestions": [
+        "very fast (cite actual speed)"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "low-latency",
+      "replacement": "fast response (cite milliseconds)",
+      "suggestions": [
+        "fast response (cite milliseconds)"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "performant",
+      "replacement": "fast, efficient (provide metrics)",
+      "suggestions": [
+        "fast, efficient (provide metrics)"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "modular",
+      "replacement": "separable components, independent parts",
+      "suggestions": [
+        "separable components",
+        "independent parts"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "extensible",
+      "replacement": "can be expanded, supports additions",
+      "suggestions": [
+        "can be expanded",
+        "supports additions"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "adaptable",
+      "replacement": "adjusts to needs, configurable",
+      "suggestions": [
+        "adjusts to needs",
+        "configurable"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "no-code",
+      "replacement": "visual configuration, no programming needed",
+      "suggestions": [
+        "visual configuration",
+        "no programming needed"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "low-code",
+      "replacement": "minimal programming, mostly visual",
+      "suggestions": [
+        "minimal programming",
+        "mostly visual"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "drag-and-drop",
+      "replacement": "visual interface, mouse-driven",
+      "suggestions": [
+        "visual interface",
+        "mouse-driven"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "user-friendly",
+      "replacement": "easy to use, intuitive",
+      "suggestions": [
+        "easy to use",
+        "intuitive"
+      ],
+      "category": "Corporate",
+      "points": 2
+    },
+    {
+      "phrase": "awesome",
+      "replacement": "be specific about what makes it good",
+      "suggestions": [
+        "be specific about what makes it good"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "fantastic",
+      "replacement": "describe the actual features",
+      "suggestions": [
+        "describe the actual features"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "spectacular",
+      "replacement": "cite specific achievements",
+      "suggestions": [
+        "cite specific achievements"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "phenomenal",
+      "replacement": "provide measurable results",
+      "suggestions": [
+        "provide measurable results"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "outstanding",
+      "replacement": "explain what stands out",
+      "suggestions": [
+        "explain what stands out"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "exceptional",
+      "replacement": "describe the exception",
+      "suggestions": [
+        "describe the exception"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "extraordinary",
+      "replacement": "compare to ordinary alternatives",
+      "suggestions": [
+        "compare to ordinary alternatives"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "stunning",
+      "replacement": "provide concrete details",
+      "suggestions": [
+        "provide concrete details"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "insanely good",
+      "replacement": "use specific, measurable terms",
+      "suggestions": [
+        "use specific",
+        "measurable terms"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "epic",
+      "replacement": "describe scope or scale specifically",
+      "suggestions": [
+        "describe scope",
+        "scale specifically"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "legendary",
+      "replacement": "cite the history or legacy",
+      "suggestions": [
+        "cite the history",
+        "legacy"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "10x",
+      "replacement": "provide actual comparison metrics",
+      "suggestions": [
+        "provide actual comparison metrics"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "secrets to success",
+      "replacement": "specific methods, proven techniques",
+      "suggestions": [
+        "specific methods",
+        "proven techniques"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "hidden gems",
+      "replacement": "underused features, lesser-known options",
+      "suggestions": [
+        "underused features",
+        "lesser-known options"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "insider tips",
+      "replacement": "expert advice, advanced techniques",
+      "suggestions": [
+        "expert advice",
+        "advanced techniques"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "exclusive access",
+      "replacement": "early access, limited availability",
+      "suggestions": [
+        "early access",
+        "limited availability"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "VIP treatment",
+      "replacement": "premium features, priority support",
+      "suggestions": [
+        "premium features",
+        "priority support"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "elite members",
+      "replacement": "premium tier, advanced users",
+      "suggestions": [
+        "premium tier",
+        "advanced users"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "early bird",
+      "replacement": "launch discount, introductory price",
+      "suggestions": [
+        "launch discount",
+        "introductory price"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "don't miss out",
+      "replacement": "available until [date], limited quantity",
+      "suggestions": [
+        "available until [date], limited quantity"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "FOMO",
+      "replacement": "state the actual deadline or limit",
+      "suggestions": [
+        "state the actual deadline",
+        "limit"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "hurry",
+      "replacement": "ends [specific date/time]",
+      "suggestions": [
+        "ends [specific date/time]"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "fast-track",
+      "replacement": "expedited process, priority handling",
+      "suggestions": [
+        "expedited process",
+        "priority handling"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "shortcuts",
+      "replacement": "efficient methods, time-saving techniques",
+      "suggestions": [
+        "efficient methods",
+        "time-saving techniques"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "life hacks",
+      "replacement": "time-saving tips, efficiency methods",
+      "suggestions": [
+        "time-saving tips",
+        "efficiency methods"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "growth hacking",
+      "replacement": "rapid experimentation, data-driven marketing",
+      "suggestions": [
+        "rapid experimentation",
+        "data-driven marketing"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "master class",
+      "replacement": "expert training, advanced course",
+      "suggestions": [
+        "expert training",
+        "advanced course"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "blueprint",
+      "replacement": "detailed plan, step-by-step guide",
+      "suggestions": [
+        "detailed plan",
+        "step-by-step guide"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "foolproof",
+      "replacement": "reliable method, proven process",
+      "suggestions": [
+        "reliable method",
+        "proven process"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "no-brainer",
+      "replacement": "obvious choice, clear benefit",
+      "suggestions": [
+        "obvious choice",
+        "clear benefit"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "overnight success",
+      "replacement": "cite actual timeline and effort",
+      "suggestions": [
+        "cite actual timeline and effort"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "instant results",
+      "replacement": "state actual timeframe",
+      "suggestions": [
+        "state actual timeframe"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "right now",
+      "replacement": "specify when it's available",
+      "suggestions": [
+        "specify when it's available"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "don't delay",
+      "replacement": "available until [date]",
+      "suggestions": [
+        "available until [date]"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "take action now",
+      "replacement": "sign up by [date], offer ends [date]",
+      "suggestions": [
+        "sign up by [date], offer ends [date]"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "try it free",
+      "replacement": "free trial until [date], no credit card required",
+      "suggestions": [
+        "free trial until [date], no credit card required"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "cancel anytime",
+      "replacement": "no long-term contract, month-to-month",
+      "suggestions": [
+        "no long-term contract",
+        "month-to-month"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "money-back guarantee",
+      "replacement": "refund within [X] days if unsatisfied",
+      "suggestions": [
+        "refund within [X] days if unsatisfied"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "100% free",
+      "replacement": "no cost, no payment required",
+      "suggestions": [
+        "no cost",
+        "no payment required"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "no catch",
+      "replacement": "transparent pricing, clear terms",
+      "suggestions": [
+        "transparent pricing",
+        "clear terms"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "trusted by millions",
+      "replacement": "cite actual user count and source",
+      "suggestions": [
+        "cite actual user count and source"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "award-winning",
+      "replacement": "won [specific award] in [year]",
+      "suggestions": [
+        "won [specific award] in [year]"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "#1 rated",
+      "replacement": "top-rated by [source], ranked #1 on [platform]",
+      "suggestions": [
+        "top-rated by [source], ranked #1 on [platform]"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "5-star reviews",
+      "replacement": "average rating of X from Y reviews",
+      "suggestions": [
+        "average rating of X from Y reviews"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "transform your life",
+      "replacement": "describe specific improvements",
+      "suggestions": [
+        "describe specific improvements"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "change your life",
+      "replacement": "detail the expected changes",
+      "suggestions": [
+        "detail the expected changes"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "unlock your potential",
+      "replacement": "develop [specific skills]",
+      "suggestions": [
+        "develop [specific skills]"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "discover how",
+      "replacement": "state directly what they'll learn",
+      "suggestions": [
+        "state directly what they'll learn"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "learn the secret",
+      "replacement": "teach [specific skill or method]",
+      "suggestions": [
+        "teach [specific skill or method]"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "find out why",
+      "replacement": "explain the reason directly",
+      "suggestions": [
+        "explain the reason directly"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "learn more",
+      "replacement": "see full details, view documentation",
+      "suggestions": [
+        "see full details",
+        "view documentation"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "get started",
+      "replacement": "create account, sign up now",
+      "suggestions": [
+        "create account",
+        "sign up now"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "kickstart your",
+      "replacement": "begin [specific activity]",
+      "suggestions": [
+        "begin [specific activity]"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "boost your",
+      "replacement": "improve [specific metric] by [amount]",
+      "suggestions": [
+        "improve [specific metric] by [amount]"
+      ],
+      "category": "Marketing",
+      "points": 1
+    },
+    {
+      "phrase": "double your",
+      "replacement": "2x increase in [specific metric]",
+      "suggestions": [
+        "2x increase in [specific metric]"
+      ],
+      "category": "Marketing",
+      "points": 1
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "name": "eslint-plugin-deslop",
+  "version": "0.1.0",
+  "description": "ESLint plugin to flag AI and corporate slop language in Markdown",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/siquick/eslint-plugin-deslop.git"
+  },
+  "homepage": "https://github.com/siquick/eslint-plugin-deslop#readme",
+  "bugs": {
+    "url": "https://github.com/siquick/eslint-plugin-deslop/issues"
+  },
+  "license": "MIT",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "default": "./dist/index.js"
+    },
+    "./markdown-parser": {
+      "types": "./dist/markdown-parser.d.ts",
+      "import": "./dist/markdown-parser.js",
+      "require": "./dist/markdown-parser.cjs",
+      "default": "./dist/markdown-parser.js"
+    },
+    "./data/deslop-patterns.json": "./data/deslop-patterns.json",
+    "./data/slop-replacements.json": "./data/slop-replacements.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "data",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test tests/**/*.test.mjs",
+    "prepack": "npm run clean && npm run build"
+  },
+  "keywords": [
+    "eslint",
+    "eslint-plugin",
+    "markdown",
+    "copywriting",
+    "ai-writing"
+  ],
+  "peerDependencies": {
+    "eslint": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.11",
+    "eslint": "^9.39.2",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}
